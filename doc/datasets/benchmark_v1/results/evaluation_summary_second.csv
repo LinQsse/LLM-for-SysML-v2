@@ -1,0 +1,17 @@
+Model_Strategy,Samples,Zero_Scores,BLEU,ROUGE-L,SysM-P,SysM-R,SysM-F1
+glm-4-flash-250414_few-shot_1shot,13,0,13.52,44.86,0.7692,0.7692,0.7692
+qwen3-1.7b_few-shot_1shot,13,1,2.43,36.89,0.6592,0.6592,0.6592
+gemma3-1b_zero-shot_0shot,13,3,0.5,15.61,0.4532,0.4532,0.4532
+deepseek-r1-1.5b_zero-shot_0shot,13,1,0.72,18.11,0.5769,0.5769,0.5769
+deepseek-r1-1.5b_cot_0shot,13,1,0.13,17.44,0.6154,0.6154,0.6154
+qwen3-1.7b_cot_0shot,13,1,1.14,31.52,0.6923,0.6923,0.6923
+qwen3-1.7b_zero-shot_0shot,13,0,1.66,36.34,0.75,0.75,0.75
+glm-4-flash-250414_zero-shot_0shot,12,0,6.05,40.45,0.75,0.75,0.75
+gemma3-1b_cot_0shot,13,4,0.19,12.75,0.3846,0.3846,0.3846
+gemma3-1b_few-shot_3shot,13,8,1.84,14.28,0.1731,0.1731,0.1731
+qwen3-1.7b_few-shot_3shot,13,1,6.69,36.54,0.6538,0.6538,0.6538
+glm-4-flash-250414_few-shot_3shot,13,0,12.9,47.88,0.7308,0.7308,0.7308
+gemma3-1b_few-shot_1shot,13,9,0.88,12.99,0.1923,0.1923,0.1923
+deepseek-r1-1.5b_few-shot_1shot,13,1,0.94,17.7,0.6015,0.6015,0.6015
+glm-4-flash-250414_cot_0shot,13,0,4.03,34.09,0.75,0.75,0.75
+deepseek-r1-1.5b_few-shot_3shot,13,2,1.38,18.99,0.5,0.5,0.5

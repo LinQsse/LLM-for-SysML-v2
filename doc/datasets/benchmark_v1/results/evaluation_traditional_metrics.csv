@@ -1,0 +1,8 @@
+Model_Strategy,Samples,BLEU,ROUGE-L,BertScore
+few-shot_1shot,165,8.77,43.26,0.0
+few-shot_3shot,164,11.33,45.94,0.0
+gemma3-1b_zero-shot_0shot,51,3.98,21.32,0.0
+qwen3-1.7b_few-shot_1shot,165,9.09,31.38,0.0
+qwen3-1.7b_few-shot_3shot,165,9.95,32.83,0.0
+qwen3-1.7b_zero-shot_0shot,165,3.44,30.97,0.0
+zero-shot_0shot,165,3.59,35.42,0.0
